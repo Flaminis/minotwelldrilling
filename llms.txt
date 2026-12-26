@@ -1,0 +1,29 @@
+# Minot Well Drilling
+> Independent quote and referral service for well drilling in Minot, North Dakota (Ward County & Souris River Valley). Not a contractor.
+
+## Disclosure
+Minot Well Drilling forwards homeowner and property-owner quote requests to independent local providers who perform the work and set their own prices. Phone: Phone line coming soon. Email: 9mzk53z1@mail.grokbot.com.
+
+## Services
+- [Residential well drilling](https://flaminis.github.io/minotwelldrilling/services/residential-well-drilling/): New drilled wells for rural homes, acreages, and new builds across Ward County.
+- [Farm & livestock wells](https://flaminis.github.io/minotwelldrilling/services/agricultural-and-livestock-wells/): Higher-demand wells for cattle watering, shop buildings, and rural agricultural operations.
+- [Well pump replacement](https://flaminis.github.io/minotwelldrilling/services/well-pump-replacement/): Submersible pumps, constant-pressure systems, pressure tanks, and electrical controls.
+- [Well repair & deepening](https://flaminis.github.io/minotwelldrilling/services/well-repair-and-rehab/): Low yield, sand pumping, casing inspection, rehabilitation, and deepening.
+- [Well water testing](https://flaminis.github.io/minotwelldrilling/services/well-water-testing/): Hardness, iron, manganese, nitrates, bacteria, and dissolved-solids testing.
+- [Frozen lines & winter prep](https://flaminis.github.io/minotwelldrilling/services/winterization-and-thaw/): Heat-tape checks, pitless adapter service, and cold-weather wellhead protection.
+
+## Service Areas
+- [Minot](https://flaminis.github.io/minotwelldrilling/areas/minot/): City perimeter & rural Ward County
+- [Burlington](https://flaminis.github.io/minotwelldrilling/areas/burlington/): Northwest along US-2/52
+- [Surrey](https://flaminis.github.io/minotwelldrilling/areas/surrey/): East of Minot off US-2
+- [Berthold](https://flaminis.github.io/minotwelldrilling/areas/berthold/): West Ward County agricultural area
+- [Velva](https://flaminis.github.io/minotwelldrilling/areas/velva/): Southeast along US-52
+- [Sawyer](https://flaminis.github.io/minotwelldrilling/areas/sawyer/): SE Souris River corridor
+- [Des Lacs](https://flaminis.github.io/minotwelldrilling/areas/des-lacs/): West along US-2
+- [Glenburn](https://flaminis.github.io/minotwelldrilling/areas/glenburn/): North toward Renville County
+
+## Key Pages
+- [Cost Guide](https://flaminis.github.io/minotwelldrilling/costs/)
+- [FAQ](https://flaminis.github.io/minotwelldrilling/faq/)
+- [Request Quotes](https://flaminis.github.io/minotwelldrilling/quote/)
+- [About & Photo Credits](https://flaminis.github.io/minotwelldrilling/about/)
